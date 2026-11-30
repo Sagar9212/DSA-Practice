@@ -3,8 +3,8 @@
 import java.util.Scanner;
 public class MostOccurrence {
     public static void main(String[] args) {
-        try (Scanner input = new Scanner(System.in)) {
-            int number = input.nextInt();
+        try (Scanner sc = new Scanner(System.in)) {
+            int number = sc.nextInt();
             int[] count = new int[10];
             while (number > 0) {
                 int digit = number % 10;
