@@ -11,8 +11,7 @@ public class CountStringCharacters {
     }
     public static int countCharacters(String str) {
         int count = 0;
-        char[] characters = str.toCharArray();
-        for (int i = 0; i < characters.length; i++) {
+        for (char ch : str.toCharArray()) {
             count++;
         }
         return count;
